@@ -2648,7 +2648,7 @@ Privacy
 Your privacy, in plain English
 Short, honest, and no fine-print surprises.
 
-Last updated: October 29, 2026
+Last updated: November 27, 2026
 
 Who we are
 
@@ -2672,9 +2672,11 @@ Kit (formerly ConvertKit) sends our emails and keeps your email address, due mon
 
 GitHub Pages hosts this website. Like any web host, GitHub may keep basic technical logs (such as IP addresses) to keep the site secure and running. Here's GitHub's privacy statement.
 
-No tracking cookies
+Google Analytics counts visits to this website, as described below.
 
-This website doesn't use analytics, advertising or tracking cookies. Even our fonts are hosted on our own site, so your visit isn't shared with font services. If that ever changes, we'll update this page first.
+How we count visits
+
+We use Google Analytics to see how many people visit, which pages they read, and how they found us. That's so we can tell whether the site is helpful, not to show you ads. IP addresses are anonymized, and ads personalization is turned off. Google Analytics may set a first-party cookie so repeat visits aren't counted twice. We don't send Google your name, email or due month. Our fonts are still hosted on our own site, so your visit isn't shared with font services. You can read Google's privacy policy.
 
 Unsubscribe anytime
 
