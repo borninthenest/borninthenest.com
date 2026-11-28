@@ -170,14 +170,14 @@ gtag('config', 'G-XJNMRPMX8F', {anonymize_ip: true, allow_google_signals: false,
 <div class="sign"><img class="sy-photo sm" src="../assets/img/sybille-avatar.jpg" alt="Sybille" loading="lazy" decoding="async"><div>With love from my nest to yours,<br><b>Sybille</b> <span class="heart">🤍</span></div></div>
 <section class="signup" id="join">
 <h2 class="su-h">Every Sunday, a little reminder: you've got this, and you're not alone.</h2><p class="su-support">Matched to where you are: what's happening in your body, what to focus on this week, and the questions worth asking your care team.</p><p class="su-sample"><a href="../sample-letter.html">Read a sample letter →</a></p>
-<!-- Kit form 10081572 'Website signup – borninthenest.com' (double opt-in). Posts directly to Kit. -->
+<!-- Kit form 10081572 'Website signup – borninthenest.com' (single opt-in). Posts directly to Kit. -->
 <form class="su-form" action="https://app.kit.com/forms/10081572/subscriptions" method="post">
   <label><span>Email</span><input type="email" name="email_address" placeholder="you@example.com" required autocomplete="email"></label>
   <label><span>First name <span class="opt">(optional)</span></span><input type="text" name="fields[first_name]" placeholder="Your first name" autocomplete="given-name"></label>
   <label class="su-due"><span>Due month</span><select name="fields[due_month]" required><option value="" disabled selected>Choose your month</option><option value="2026-10">October 2026</option><option value="2026-11">November 2026</option><option value="2026-12">December 2026</option><option value="2027-01">January 2027</option><option value="2027-02">February 2027</option><option value="2027-03">March 2027</option><option value="2027-04">April 2027</option><option value="2027-05">May 2027</option><option value="2027-06">June 2027</option><option value="2027-07">July 2027</option><option value="2027-08">August 2027</option><option value="dreaming">Not pregnant yet / just dreaming</option></select><small class="su-why">Why just the month? Due dates usually start with a formula a doctor came up with in 1812. Your baby has never heard of it. 😄 Your month is all we need.</small></label><script>(function(s){var M=['January','February','March','April','May','June','July','August','September','October','November','December'],d=new Date(),h='<option value="" disabled selected>Choose your month</option>';for(var i=0;i<11;i++){var y=d.getFullYear()+Math.floor((d.getMonth()+i)/12),m=(d.getMonth()+i)%12;h+='<option value="'+y+'-'+(m<9?'0':'')+(m+1)+'">'+M[m]+' '+y+'</option>'}h+='<option value="dreaming">Not pregnant yet / just dreaming</option>';s.innerHTML=h})(document.currentScript.previousElementSibling.querySelector('select'))</script>
   <button type="submit">Send me the weekly letter 💌</button>
 </form>
-<p class="small">No spam, unsubscribe anytime. We never sell or share your information. After signing up, check your inbox to confirm. Education only, not medical advice. <a href="../privacy.html">Privacy</a></p>
+<p class="small">No spam, unsubscribe anytime. We never sell or share your information. Education only, not medical advice. <a href="../privacy.html">Privacy</a></p>
 </section>
 
 </main>
@@ -197,5 +197,18 @@ if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: red
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
 els.forEach(function(el){el.classList.add('rv');io.observe(el)});})();
 </script>
+<script>/* bitn signup events (subs1000-1128) */
+(function(){if(typeof gtag!=='function')return;
+document.querySelectorAll('form.su-form').forEach(function(f,i){f.addEventListener('submit',function(e){
+ if(f.dataset.sent)return; if(f.checkValidity&&!f.checkValidity())return;
+ e.preventDefault(); f.dataset.sent='1';
+ var done=false,go=function(){if(done)return;done=true;f.submit()};
+ gtag('event','sign_up',{method:'kit_form',form_location:f.getAttribute('data-loc')||(i===0?'first':'bottom'),page_path:location.pathname,transport_type:'beacon',event_callback:go});
+ setTimeout(go,800);
+});});
+var p=location.pathname;
+if(/\/welcome\.html$/.test(p))gtag('event','signup_pending');
+if(/\/confirmed\.html$/.test(p))gtag('event','signup_confirmed');
+})();</script>
 </body>
 </html>
