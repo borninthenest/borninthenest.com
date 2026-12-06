@@ -518,3 +518,6 @@ img[src$="hero-window.jpg"]{object-position:60% 0%}img[src$="candid-socks.jpg"]{
     border-left-width: 2px;
   }
 }
+.qask-sm{grid-template-columns:1fr 1fr}
+.qask-sm .qask{padding:14px 18px;font-size:16px}
+@media (min-width:900px){.qask-sm{grid-template-columns:repeat(4,1fr)}}
