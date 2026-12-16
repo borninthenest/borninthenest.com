@@ -560,3 +560,21 @@ img[src$="hero-window.jpg"]{object-position:60% 0%}img[src$="candid-socks.jpg"]{
  html{scroll-padding-top:72px}
 }
 @media (prefers-reduced-motion:reduce){.nav-bars::before,.nav-bars::after{transition:none}}
+
+/* mobile-fixes-1215 (Dec 15, 2026): stop sideways scrolling on phones. Long source URLs wrap, the homepage
+   state grid and the mid-page signup form can shrink below their content width. No wording changes. */
+.src a, .src li{overflow-wrap:anywhere;word-break:break-word}
+img,video,iframe,svg.wide-media{max-width:100%}
+pre,code{max-width:100%;overflow-x:auto}
+table{max-width:100%}
+.table-wrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.su-form,.su-form label{min-width:0}
+.su-form{grid-template-columns:minmax(0,1fr)}
+.su-form input,.su-form select{min-width:0;max-width:100%}
+.qask{min-width:0}
+.qask-grid{grid-template-columns:minmax(0,1fr)}
+@media (min-width:700px){.qask-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.qask-sm{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:900px){.qask-sm{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* 320px phones: two state tiles cannot fit a long state name beside the arrow, so stack them in one column */
+@media (max-width:339px){.qask-sm{grid-template-columns:minmax(0,1fr)}}
