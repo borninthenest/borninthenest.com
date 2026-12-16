@@ -521,3 +521,42 @@ img[src$="hero-window.jpg"]{object-position:60% 0%}img[src$="candid-socks.jpg"]{
 .qask-sm{grid-template-columns:1fr 1fr}
 .qask-sm .qask{padding:14px 18px;font-size:16px}
 @media (min-width:900px){.qask-sm{grid-template-columns:repeat(4,1fr)}}
+
+/* nav-cleanup-1215 (Dec 15, 2026): simpler top navigation (Sybille: "Too much going on here and confusing").
+   Desktop: Lessons, Guides, My take, More (dropdown). Phones up to 640px: logo + one Menu button. */
+.site-head{flex-wrap:nowrap}
+.nav-desktop{display:flex;align-items:center;gap:4px 26px;margin-left:auto;font-size:15px;white-space:nowrap;overflow:visible}
+.nav-desktop>a,.nav-more>summary{color:var(--ink);text-decoration:none;opacity:.74;padding:6px 0;border-bottom:1.5px solid transparent}
+.nav-desktop>a:hover,.nav-more>summary:hover{opacity:1;color:var(--ink)}
+.nav-desktop>a[aria-current],.nav-more>summary.has-current{opacity:1;border-bottom-color:var(--ink)}
+.nav-more{position:relative}
+.nav-more>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:7px;font-size:15px}
+.nav-more>summary::-webkit-details-marker,.nav-toggle::-webkit-details-marker{display:none}
+.nav-more>summary::marker,.nav-toggle::marker{content:''}
+.nav-more>summary::after{content:'';width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translate(-1px,-1px)}
+.nav-more[open]>summary::after{transform:rotate(-135deg) translate(-1px,-1px)}
+.nav-more-list{position:absolute;right:0;top:calc(100% + 12px);min-width:200px;background:var(--paper);border:1px solid rgba(18,16,18,.08);border-radius:14px;box-shadow:0 12px 32px rgba(18,16,18,.10);padding:8px;display:flex;flex-direction:column;z-index:130}
+.nav-more-list a{display:block;padding:10px 14px;border-radius:9px;color:var(--ink);text-decoration:none;font-size:15px;opacity:.86;white-space:nowrap}
+.nav-more-list a:hover{background:var(--bone);opacity:1;color:var(--ink)}
+.nav-more-list a[aria-current]{background:var(--blush);opacity:1}
+.nav-menu{display:none;margin-left:auto}
+.nav-toggle{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:6px 2px 6px 10px;color:var(--ink);font-size:15px;font-weight:500}
+.nav-bars{position:relative;display:inline-block;width:18px;height:12px}
+.nav-bars::before,.nav-bars::after{content:'';position:absolute;left:0;right:0;height:1.8px;border-radius:2px;background:currentColor;transition:transform .2s ease,top .2s ease}
+.nav-bars::before{top:0;box-shadow:0 5px 0 currentColor}
+.nav-bars::after{top:10px}
+.nav-menu[open] .nav-bars::before{top:5px;box-shadow:none;transform:rotate(45deg)}
+.nav-menu[open] .nav-bars::after{top:5px;transform:rotate(-45deg)}
+.nav-menu-list{position:absolute;left:0;right:0;top:100%;background:var(--paper);border-top:1px solid rgba(18,16,18,.06);border-bottom:1px solid rgba(18,16,18,.08);box-shadow:0 14px 28px rgba(18,16,18,.08);padding:6px 20px 14px;display:flex;flex-direction:column;z-index:130}
+.nav-menu-list a{display:block;padding:13px 2px;font-size:17px;color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(18,16,18,.06);opacity:.86}
+.nav-menu-list a:last-child{border-bottom:0}
+.nav-menu-list a[aria-current]{opacity:1;font-weight:600;color:var(--berry-ink)}
+@media (max-width:719px){.nav-desktop{margin-left:auto;width:auto;margin-right:0;padding:0}}
+@media (max-width:640px){
+ .nav-desktop{display:none}
+ .nav-menu{display:block}
+ .site-head{min-height:56px}
+ .home .site-head .brand{padding:12px 0}
+ html{scroll-padding-top:72px}
+}
+@media (prefers-reduced-motion:reduce){.nav-bars::before,.nav-bars::after{transition:none}}
