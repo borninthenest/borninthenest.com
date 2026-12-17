@@ -199,7 +199,7 @@ img[src$="hero-window.jpg"]{object-position:60% 0%}img[src$="candid-socks.jpg"]{
 .meet p{font-size:18.5px;color:#3a3437;margin:0 0 18px}
 .meet .eyebrow{font-size:13px;color:var(--berry);margin:0 0 14px}
 .meet .link{font-weight:500;text-decoration:none;font-size:17px}
-@media (min-width:900px){.meet{grid-template-columns:.8fr 1fr;gap:64px}}
+@media (min-width:900px){.meet{grid-template-columns:minmax(0,760px);gap:64px}}
 .photo-ph{background:var(--bone);border:1.5px dashed var(--berry);color:var(--berry);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .photo-ph.lg{width:100%;max-width:440px;aspect-ratio:4/5;border-radius:var(--r);gap:10px;padding:20px}
 .photo-ph.lg .mark{width:56px;height:42px}
@@ -348,7 +348,7 @@ img[src$="hero-window.jpg"]{object-position:60% 0%}img[src$="candid-socks.jpg"]{
 .ty-wait-links{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0!important}
 .ty-wait-links a{font-weight:500;text-decoration:none}
 .nf-links{display:flex;flex-wrap:wrap;gap:12px}
-.about-top{display:grid;grid-template-columns:104px minmax(0,1fr);grid-template-areas:"photo head" "mission mission" "intro intro";gap:6px 16px;align-items:center;padding:18px 0 4px}
+.about-top{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "mission" "intro";gap:6px 0;align-items:center;padding:18px 0 4px}
 .at-photo{grid-area:photo;margin:0}
 .sy-photo.at{width:104px;height:130px;object-fit:cover;object-position:60% 20%;border-radius:18px;display:block}
 .at-head{grid-area:head}
@@ -359,7 +359,7 @@ img[src$="hero-window.jpg"]{object-position:60% 0%}img[src$="candid-socks.jpg"]{
 .at-intro{grid-area:intro;margin:12px 0 0;font-size:16.5px;line-height:1.55}
 .about-body{margin-top:8px}
 @media (min-width:860px){
- .about-top{grid-template-columns:minmax(0,380px) minmax(0,1fr);grid-template-areas:"photo head" "photo mission" "photo intro";grid-template-rows:auto auto 1fr;gap:0 52px;align-items:start;padding:40px 0 12px;max-width:1040px}
+ .about-top{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "mission" "intro";gap:0;align-items:start;padding:40px 0 12px;max-width:680px}
  .sy-photo.at{width:100%;height:auto;aspect-ratio:4/5;max-height:calc(100svh - 150px);border-radius:var(--r)}
  .at-head{align-self:end;padding-top:24px}
  .at-head h1{margin-bottom:4px}
