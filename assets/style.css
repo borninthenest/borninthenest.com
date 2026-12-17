@@ -199,29 +199,16 @@ img[src$="hero-window.jpg"]{object-position:60% 0%}img[src$="candid-socks.jpg"]{
 .meet p{font-size:18.5px;color:#3a3437;margin:0 0 18px}
 .meet .eyebrow{font-size:13px;color:var(--berry);margin:0 0 14px}
 .meet .link{font-weight:500;text-decoration:none;font-size:17px}
-@media (min-width:900px){.meet{grid-template-columns:minmax(0,760px);gap:64px}}
-.photo-ph{background:var(--bone);border:1.5px dashed var(--berry);color:var(--berry);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.photo-ph.lg{width:100%;max-width:440px;aspect-ratio:4/5;border-radius:var(--r);gap:10px;padding:20px}
-.photo-ph.lg .mark{width:56px;height:42px}
-.ph-t{font-weight:600;font-size:17px;color:var(--ink)}
-.ph-s{font-size:13px;color:var(--graphite)}
-.photo-ph.sm{width:56px;height:56px;border-radius:50%;flex:0 0 auto;font-weight:600;font-size:20px}
-.sy-photo.lg{width:100%;max-width:440px;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
-.sy-photo.sm{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+@media (min-width:900px){.meet{grid-template-columns:minmax(0,760px);gap:64px;justify-content:center}}
 .sign{display:flex;gap:16px;align-items:center}
-.about-photo{margin:36px auto 0;display:flex;justify-content:center}
-.about-photo .photo-ph.lg{max-width:360px}
 .site-foot .wink{font-size:13.5px;font-style:italic;color:var(--graphite);margin-bottom:10px}
 /* ---- real photos ---- */
 .pfig{margin:32px 0}
 .pfig img{width:100%;border-radius:var(--r)}
 .pfig:not(.wide-fig) img{max-width:420px;margin:0 auto;aspect-ratio:4/5;object-fit:cover}
-.about-photo .sy-photo.lg{max-width:400px;aspect-ratio:2/3}
-.meet .sy-photo.lg{max-width:480px}
 .small a{color:inherit;text-decoration:underline}
 /* ---- thank-you pages ---- */
 .ty-head{padding-top:56px}
-.ty-head .sy-photo.sm{width:96px;height:96px;margin:0 auto 22px;display:block;box-shadow:0 0 0 6px var(--blush)}
 .ty-card{background:var(--blush);border-radius:var(--r);padding:30px 26px;margin-top:28px!important;margin-bottom:12px!important}
 .ty-card h2{font-size:clamp(24px,3vw,32px);font-weight:600;letter-spacing:-.025em;line-height:1.15;margin:0 0 14px}
 .ty-card p{margin:0 0 14px}.ty-card .ctas{margin-top:20px}
@@ -349,8 +336,6 @@ img[src$="hero-window.jpg"]{object-position:60% 0%}img[src$="candid-socks.jpg"]{
 .ty-wait-links a{font-weight:500;text-decoration:none}
 .nf-links{display:flex;flex-wrap:wrap;gap:12px}
 .about-top{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "mission" "intro";gap:6px 0;align-items:center;padding:18px 0 4px}
-.at-photo{grid-area:photo;margin:0}
-.sy-photo.at{width:104px;height:130px;object-fit:cover;object-position:60% 20%;border-radius:18px;display:block}
 .at-head{grid-area:head}
 .at-head .tagline{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--berry);margin-bottom:6px}
 .at-head h1{font-size:clamp(30px,4.6vw,56px);font-weight:600;letter-spacing:-.035em;line-height:1.04;margin:0}
@@ -360,7 +345,6 @@ img[src$="hero-window.jpg"]{object-position:60% 0%}img[src$="candid-socks.jpg"]{
 .about-body{margin-top:8px}
 @media (min-width:860px){
  .about-top{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "mission" "intro";gap:0;align-items:start;padding:40px 0 12px;max-width:680px}
- .sy-photo.at{width:100%;height:auto;aspect-ratio:4/5;max-height:calc(100svh - 150px);border-radius:var(--r)}
  .at-head{align-self:end;padding-top:24px}
  .at-head h1{margin-bottom:4px}
  .at-intro{font-size:17.5px}
