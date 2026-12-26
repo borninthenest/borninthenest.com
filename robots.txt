@@ -52,3 +52,5 @@ Disallow: /previews/
 
 # AI-readable site guide: https://borninthenest.com/llms.txt (full text: https://borninthenest.com/llms-full.txt)
 Sitemap: https://borninthenest.com/sitemap.xml
+Sitemap: https://borninthenest.com/de/sitemap.xml
+Sitemap: https://borninthenest.com/it/sitemap.xml
