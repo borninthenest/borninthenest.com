@@ -562,3 +562,25 @@ table{max-width:100%}
 @media (min-width:900px){.qask-sm{grid-template-columns:repeat(4,minmax(0,1fr))}}
 /* 320px phones: two state tiles cannot fit a long state name beside the arrow, so stack them in one column */
 @media (max-width:339px){.qask-sm{grid-template-columns:minmax(0,1fr)}}
+
+/* mobile-hero-gap-1226 (Dec 26, 2026): on phones the homepage hero ended with a large cream pad under
+   "Read on", and the lessons section right below it stayed invisible until scrolled (the scroll-reveal
+   waits until a section rises above the bottom 8% of the screen), so the page looked like it ended in
+   blank white space (Sybille, Dec 26). Tighter spacing plus showing that first section right away, so its
+   heading is visible under the button. Scoped to .home; desktop unchanged. */
+@media (max-width: 768px) {
+  .home .hero-txt {
+    padding-top: 24px;
+    padding-bottom: 12px;
+  }
+  .home .hero-line {
+    margin-bottom: 18px;
+  }
+  .home #lessons.sec {
+    padding-top: 10px;
+  }
+  .home main > .hero + #lessons.rv {
+    opacity: 1;
+    transform: none;
+  }
+}
